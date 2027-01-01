@@ -16,7 +16,7 @@ embed-resource = "3.0"
 
 # COM bindings for the settings window's Direct2D/DirectWrite rendering.
 [dependencies.windows]
-version = "0.62"
+version = "0.101"
 features = [
     "Win32_Foundation",
     "Win32_Graphics_Direct2D",
@@ -28,10 +28,10 @@ features = [
 ]
 
 [dependencies.windows-numerics]
-version = "0.3"
+version = "0.101"
 
 [dependencies.windows-sys]
-version = "0.61"
+version = "0.101"
 features = [
     "Win32_Foundation",
     "Win32_Security",
